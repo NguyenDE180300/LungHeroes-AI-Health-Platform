@@ -1,4 +1,4 @@
-# VietMed AI Health Platform
+# LungHeroes AI Health Platform
 
 **Lung Heroes Team - Devfest 2026**
 
